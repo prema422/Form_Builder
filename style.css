@@ -1,0 +1,89 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins', sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#667eea,#764ba2);
+min-height:100vh;
+display:flex;
+justify-content:center;
+padding:40px 0;
+}
+
+.container{
+background:#fff;
+width:700px;
+padding:30px;
+border-radius:15px;
+box-shadow:0 20px 40px rgba(0,0,0,0.3);
+}
+
+h1{
+text-align:center;
+margin-bottom:20px;
+}
+
+.controls{
+display:flex;
+gap:10px;
+margin-bottom:20px;
+}
+
+.controls input,
+.controls select{
+padding:8px;
+border-radius:8px;
+border:1px solid #ccc;
+flex:1;
+}
+
+button{
+padding:8px 15px;
+border:none;
+border-radius:8px;
+background:#667eea;
+color:#fff;
+cursor:pointer;
+font-weight:600;
+}
+
+button:hover{
+opacity:0.9;
+}
+
+.form-preview{
+display:flex;
+flex-direction:column;
+gap:15px;
+margin-bottom:20px;
+}
+
+.field{
+display:flex;
+flex-direction:column;
+}
+
+.field input,
+.field textarea{
+padding:8px;
+border-radius:6px;
+border:1px solid #ccc;
+}
+
+.actions{
+display:flex;
+gap:10px;
+margin-bottom:15px;
+}
+
+pre{
+background:#f4f4f4;
+padding:15px;
+border-radius:8px;
+max-height:200px;
+overflow:auto;
+font-size:13px;
+}
